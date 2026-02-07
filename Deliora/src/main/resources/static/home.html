@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants - Deliora</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo"><img src="/images/icon.png" alt="Deliora Logo" class="logo-icon"> Deliora</h1>
+
+            <div class="nav-links">
+                <span id="user-name"></span>
+
+                <a href="/cart.html" class="btn-cart">
+                    🛒 Cart (<span id="cart-count">0</span>)
+                </a>
+
+                <a href="/login.html" id="auth-link" class="btn-link">
+                    Login
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h2>🍽️ Choose Your Restaurant</h2>
+
+        <div id="restaurant-list" class="restaurant-grid">
+            <!-- Restaurants loaded by JS -->
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/home.js"></script>
+
+</body>
+</html>
